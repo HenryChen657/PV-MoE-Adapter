@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pv-moe-adapter"
+version = "0.1.0"
+description = "Peer-guided view-specific Mixture-of-Experts adaptation for water quality forecasting"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch==2.7.1",
+    "chronos-forecasting==2.3.2",
+    "transformers==4.53.1",
+    "numpy==2.1.2",
+    "pandas==2.3.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["pv_moe_adapter*"]
