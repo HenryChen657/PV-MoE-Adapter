@@ -1,0 +1,128 @@
+{
+  "backbone_id": "amazon/chronos-2",
+  "backbone_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "frozen_parameters": 119477664,
+  "trainable_parameters": 2034693,
+  "adapter": {
+    "peer_mode": "PG",
+    "view_mode": "VB",
+    "router_mode": "RC",
+    "dropout": 0.0,
+    "router_hidden_dim": 32,
+    "router_key_dim": 32,
+    "control_mode": "top2",
+    "peer_count_reference": 8.0
+  },
+  "train": {
+    "updates": 184,
+    "effective_groups": 8,
+    "micro_groups": 2,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "clip_norm": 1.0,
+    "seeds": [
+      20261015,
+      20261016,
+      20261017
+    ]
+  },
+  "data": {
+    "files": {
+      "train": "main_train.npz",
+      "validation": "main_validation.npz",
+      "test": "main_test.npz"
+    },
+    "file_sha256": {
+      "train": "b055c4533ea991044683d2a0b4c68a90cbffa96bc5126bd74b918ae5d2e5f542",
+      "validation": "f07215fd1e8c0580e21719713259b904135da1ff10c10eb2dc73701f207a0269",
+      "test": "d37186f26c4415da8f74913e81e3f5ce297992357f2a2941b166116e6f54d1df"
+    },
+    "validation_windows": {
+      "D": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "C": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    "clean_csv_sha256": "443d6bc9fb3f92d6effb5c113bf6fc93b7ed11ab69c746b8cf650e545713719d",
+    "input_indicators": [
+      "水温",
+      "pH",
+      "溶解氧",
+      "高锰酸盐指数",
+      "氨氮",
+      "总磷",
+      "总氮",
+      "电导率",
+      "浊度"
+    ],
+    "paper_indicators": [
+      "水温",
+      "总磷",
+      "总氮",
+      "电导率",
+      "高锰酸盐指数",
+      "pH"
+    ],
+    "paper_stations": [
+      "朱厍港口",
+      "胥湖心",
+      "312国道桥"
+    ],
+    "included_stations": [
+      "朱厍港口",
+      "胥湖心",
+      "312国道桥"
+    ]
+  }
+}
