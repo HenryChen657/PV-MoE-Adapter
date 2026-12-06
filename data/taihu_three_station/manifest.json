@@ -1,0 +1,47 @@
+{
+  "scope": "Three-station slice of the original chronological Taihu windows",
+  "station_names": {
+    "S2": "朱厍港口",
+    "S3": "胥湖心",
+    "S4": "312国道桥"
+  },
+  "context": 256,
+  "horizon": 64,
+  "hours_per_step": 4,
+  "validation_dev_windows": 31,
+  "validation_confirmation_windows": 20,
+  "per_station_window_counts": {
+    "train": {
+      "朱厍港口": 559,
+      "胥湖心": 458,
+      "312国道桥": 451
+    },
+    "validation": {
+      "朱厍港口": 18,
+      "胥湖心": 18,
+      "312国道桥": 18
+    },
+    "test": {
+      "朱厍港口": 18,
+      "胥湖心": 18,
+      "312国道桥": 18
+    }
+  },
+  "indicator_order": [
+    "水温",
+    "pH",
+    "溶解氧",
+    "高锰酸盐指数",
+    "氨氮",
+    "总磷",
+    "总氮",
+    "电导率",
+    "浊度"
+  ],
+  "files_sha256": {
+    "train": "b055c4533ea991044683d2a0b4c68a90cbffa96bc5126bd74b918ae5d2e5f542",
+    "validation": "f07215fd1e8c0580e21719713259b904135da1ff10c10eb2dc73701f207a0269",
+    "test": "d37186f26c4415da8f74913e81e3f5ce297992357f2a2941b166116e6f54d1df"
+  },
+  "source_row_field": "Zero-based row in the original split NPZ"
+}
