@@ -8,7 +8,7 @@ PV-MoE-Adapter freezes the [Chronos-2 backbone](https://huggingface.co/amazon/ch
 
 <p align="center"><img src="figures/model_architecture.png" width="1050" alt="PV-MoE-Adapter architecture showing the frozen Chronos-2 backbone, peer-guided aggregation, view-specific experts, and content-matching Top-2 routing"></p>
 
-**Figure 1.** PV-MoE-Adapter architecture. The adapter reads features from Chronos-2 encoder blocks 3 and 7 and adds its residual at block 7.
+**Figure 1.** Architecture of the proposed Peer‑guided View‑specific Mixture‑of‑Experts Adapter (PV-MoE-Adapter).
 
 ## Dataset and evaluation
 
