@@ -59,9 +59,27 @@ The paper compares PV-MoE-Adapter with **13 baselines** across three families. T
 
 PV-MoE-Adapter has the lowest nMAE on all six reported indicators. XLinear has the lowest pH nMSE, and DLinear has the highest pH R². Tables 2 and 3 report six-station averages. In Table 3, **bold** marks the best score in each column.
 
-<p align="center"><img src="figures/table2_forecasting_performance.png" width="900" alt="Table 2. Six-station results for water temperature, total phosphorus, and total nitrogen."></p>
+**Table 2. Comparison of average prediction performance for the water temperature (WT), total phosphorus (TP), and total nitrogen (TN).**
 
-**Table 3. Electrical conductivity, permanganate index, and pH**
+| Model | WT nMAE↓ |  WT nMSE↓ | WT R²↑ | TP nMAE↓ |  TP nMSE↓ | TP R²↑ | TN nMAE↓ |  TN nMSE↓ | TN R²↑ |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Autoformer     | 0.46996 | 0.31172| 0.5037 | 0.49631 | 1.12534| -0.0287| 0.40031 | 0.26621| 0.2969 |
+| iTransformer   | 0.17386 | 0.05231| 0.9165 | 0.40071 | 1.03704| 0.2384 | 0.27675 | 0.14533| 0.6049 |
+| PatchTST       | 0.17257 | 0.05042| 0.9194 | 0.38675 | 1.00335| 0.2595 | 0.26906 | 0.13966| 0.6189 |
+| FAiT           | 0.15917 | 0.04361| 0.9301 | 0.40734 | 1.01828| 0.2274 | 0.27317 | 0.14423| 0.6053 |
+| DLinear        | 0.20925 | 0.07162| 0.8860 | 0.41106 | 1.00643| 0.2462 | 0.29009 | 0.15286| 0.5895 |
+| LatentTSF      | 0.20091 | 0.06563| 0.8954 | 0.40893 | 1.00342| 0.2381 | 0.29524 | 0.15740| 0.5833 |
+| TimesNet       | 0.16174 | 0.04399| 0.9299 | 0.41416 | 1.05088| 0.1678 | 0.27694 | 0.14530| 0.6047 |
+| TimeMixer++    | 0.16576 | 0.04717| 0.9245 | 0.39026 | 1.00417| 0.2549 | 0.26978 | 0.14077| 0.6155 |
+| XLinear        | 0.15959 | 0.04453| 0.9287 | 0.40134 | 1.01369| 0.2710 | 0.26442 | 0.13551| 0.6226 |
+| Chronos-2      | 0.14954 | 0.04240| 0.9312 | 0.37443 | 0.99854| 0.2032 | 0.27091 | 0.14677| 0.5844 |
+| Moirai-MoE     | 0.14970 | 0.04422| 0.9281 | 0.39913 | 1.07992| 0.2523 | 0.27675 | 0.15784| 0.5516 |
+| Time-MoE       | 0.15717 | 0.04809| 0.9221 | 0.42231 | 1.03153| 0.1847 | 0.29254 | 0.15652| 0.5631 |
+| Timestral      | 0.15296 | 0.04627| 0.9245 | 0.37791 | 0.99956| 0.2081 | 0.26357 | 0.13558| 0.6174 |
+| PV-MoE-Adapter | 0.13613 | 0.03567| 0.9422 | 0.35577 | 0.98064| 0.2948 | 0.25546 | 0.13159| 0.6256 |
+
+
+**Table 3. Comparison of average prediction performance for the electrical conductivity (EC), permanganate index (PI), and pH.**
 
 | Model | EC nMAE↓ | EC nMSE↓ | EC R²↑ | PI nMAE↓ | PI nMSE↓ | PI R²↑ | pH nMAE↓ | pH nMSE↓ | pH R²↑ |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
