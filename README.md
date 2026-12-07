@@ -4,6 +4,12 @@ The Pytorch implementation of PV-MoE-Adapter: A Peer-guided View-specific Mixtur
 
 PV-MoE-Adapter freezes the [Chronos-2 backbone](https://huggingface.co/amazon/chronos-2). Encoder blocks 3 and 7 provide features for the expert views, and the adapter injects its residual at block 7. The adapter weights peer indicators by their reliability and similarity. A learned Top-2 router selects two of the four view-specific experts, and their weighted outputs are added to a shared residual branch. The adapter has **2,034,693 trainable parameters** and the frozen backbone has **119,477,664 parameters**.
 
+## Model architecture
+
+<p align="center"><img src="figures/model_architecture.png" width="1050" alt="PV-MoE-Adapter architecture showing the frozen Chronos-2 backbone, peer-guided aggregation, view-specific experts, and content-matching Top-2 routing"></p>
+
+**Figure 1.** PV-MoE-Adapter architecture. The adapter reads features from Chronos-2 encoder blocks 3 and 7 and adds its residual at block 7.
+
 ## Dataset and evaluation
 
 The paper reports results for **six stations and six water-quality indicators** in the Taihu region. Monitoring records are aligned to a four-hour grid. Each sample uses 256 historical steps to predict the next 64 steps. The historical split follows a chronological 8:1:1 protocol.
