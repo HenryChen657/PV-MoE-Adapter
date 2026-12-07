@@ -76,7 +76,7 @@ PV-MoE-Adapter has the lowest nMAE on all six reported indicators. XLinear has t
 | Moirai-MoE     | 0.14970 | 0.04422| 0.9281 | 0.39913 | 1.07992| 0.2523 | 0.27675 | 0.15784| 0.5516 |
 | Time-MoE       | 0.15717 | 0.04809| 0.9221 | 0.42231 | 1.03153| 0.1847 | 0.29254 | 0.15652| 0.5631 |
 | Timestral      | 0.15296 | 0.04627| 0.9245 | 0.37791 | 0.99956| 0.2081 | 0.26357 | 0.13558| 0.6174 |
-| PV-MoE-Adapter | 0.13613 | 0.03567| 0.9422 | 0.35577 | 0.98064| 0.2948 | 0.25546 | 0.13159| 0.6256 |
+| PV-MoE-Adapter | **0.13613** | **0.03567**| **0.9422** | **0.35577** | **0.98064** | **0.2948** | **0.25546** | **0.13159** | **0.6256** |
 
 
 **Table 3. Comparison of average prediction performance for the electrical conductivity (EC), permanganate index (PI), and pH.**
