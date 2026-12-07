@@ -14,15 +14,15 @@ PV-MoE-Adapter freezes the [Chronos-2 backbone](https://huggingface.co/amazon/ch
 
 The paper reports results for **six stations and six water-quality indicators** in the Taihu region. Monitoring records are aligned to a four-hour grid. Each sample uses 256 historical steps to predict the next 64 steps. The historical split follows a chronological 8:1:1 protocol.
 
-| Station | Training windows | Validation windows | Historical test windows | Three-station configuration |
-| :--- | ---: | ---: | ---: | :---: |
-| S1 · Jiangbian Sluice | 599 | 18 | 18 | — |
-| S2 · Zhushegang Mouth | 559 | 18 | 18 | Included |
-| S3 · Xuhuxin | 458 | 18 | 18 | Included |
-| S4 · National Highway 312 Bridge | 451 | 18 | 18 | Included |
-| S5 · Wangting Upstream | 443 | 10 | 18 | — |
-| S6 · Qiandengpu Mouth | 561 | 19 | 18 | — |
-| **Six-station subtotal** | **3,071** | **101** | **108** | **S2, S3, S4** |
+| Station | Training windows | Validation windows | Historical test windows |
+| :--- | ---: | ---: | ---: |
+| S1 · Jiangbian Sluice | 599 | 18 | 18 |
+| S2 · Zhushegang Mouth | 559 | 18 | 18 |
+| S3 · Xuhuxin | 458 | 18 | 18 |
+| S4 · National Highway 312 Bridge | 451 | 18 | 18 |
+| S5 · Wangting Upstream | 443 | 10 | 18 |
+| S6 · Qiandengpu Mouth | 561 | 19 | 18 |
+| **Six-station subtotal** | **3,071** | **101** | **108** |
 
 The six reported indicators are **water temperature (WT, °C), total phosphorus (TP, mg/L), total nitrogen (TN, mg/L), electrical conductivity (EC, µS/cm), permanganate index (PI, mg/L), and pH**. The archived model inputs contain nine indicator channels. The paper tables summarize 36 selected station–indicator combinations from the historical test.
 
