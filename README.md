@@ -57,7 +57,7 @@ The paper compares PV-MoE-Adapter with **13 baselines** across three families. T
 
 ### Overall forecasting performance
 
-PV-MoE-Adapter has the lowest nMAE on all six reported indicators. XLinear has the lowest pH nMSE, and DLinear has the highest pH R². Tables 2 and 3 report six-station averages. In Table 3, **bold** marks the best score in each column.
+PV-MoE-Adapter has the lowest nMAE on all six reported indicators. XLinear has the lowest pH nMSE, and DLinear has the highest pH R². Tables 2 and 3 report six-station averages, and the **bold** marks the best score.
 
 **Table 2. Comparison of average prediction performance for the water temperature (WT), total phosphorus (TP), and total nitrogen (TN).**
 
