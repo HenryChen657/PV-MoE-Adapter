@@ -57,26 +57,9 @@ The paper compares PV-MoE-Adapter with **13 baselines** across three families. T
 
 ### Overall forecasting performance
 
-PV-MoE-Adapter has the lowest nMAE on all six reported indicators. XLinear has the lowest pH nMSE, and DLinear has the highest pH R². The tables below give the six-station averages for all models. **Bold** indicates the best score in each column.
+PV-MoE-Adapter has the lowest nMAE on all six reported indicators. XLinear has the lowest pH nMSE, and DLinear has the highest pH R². Tables 2 and 3 report six-station averages. In Table 3, **bold** marks the best score in each column.
 
-**Table 2. Water temperature, total phosphorus, and total nitrogen**
-
-| Model | WT nMAE↓ | WT nMSE↓ | WT R²↑ | TP nMAE↓ | TP nMSE↓ | TP R²↑ | TN nMAE↓ | TN nMSE↓ | TN R²↑ |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Autoformer | 0.46996 | 0.31172 | 0.5037 | 0.49631 | 1.12534 | -0.0287 | 0.40031 | 0.26621 | 0.2969 |
-| iTransformer | 0.17386 | 0.05231 | 0.9165 | 0.40071 | 1.03704 | 0.2384 | 0.27675 | 0.14533 | 0.6049 |
-| PatchTST | 0.17257 | 0.05042 | 0.9194 | 0.38675 | 1.00335 | 0.2595 | 0.26906 | 0.13966 | 0.6189 |
-| FAiT | 0.15917 | 0.04361 | 0.9301 | 0.40734 | 1.01828 | 0.2274 | 0.27317 | 0.14423 | 0.6053 |
-| DLinear | 0.20925 | 0.07162 | 0.8860 | 0.41106 | 1.00643 | 0.2462 | 0.29009 | 0.15286 | 0.5895 |
-| LatentTSF | 0.20091 | 0.06563 | 0.8954 | 0.40893 | 1.00342 | 0.2381 | 0.29524 | 0.15740 | 0.5833 |
-| TimesNet | 0.16174 | 0.04399 | 0.9299 | 0.41416 | 1.05088 | 0.1678 | 0.27694 | 0.14530 | 0.6047 |
-| TimeMixer++ | 0.16576 | 0.04717 | 0.9245 | 0.39026 | 1.00417 | 0.2549 | 0.26978 | 0.14077 | 0.6155 |
-| XLinear | 0.15959 | 0.04453 | 0.9287 | 0.40134 | 1.01369 | 0.2710 | 0.26442 | 0.13551 | 0.6226 |
-| Chronos-2 | 0.14954 | 0.04240 | 0.9312 | 0.37443 | 0.99854 | 0.2032 | 0.27091 | 0.14677 | 0.5844 |
-| Moirai-MoE | 0.14970 | 0.04422 | 0.9281 | 0.39913 | 1.07992 | 0.2523 | 0.27675 | 0.15784 | 0.5516 |
-| Time-MoE | 0.15717 | 0.04809 | 0.9221 | 0.42231 | 1.03153 | 0.1847 | 0.29254 | 0.15652 | 0.5631 |
-| Timestral | 0.15296 | 0.04627 | 0.9245 | 0.37791 | 0.99956 | 0.2081 | 0.26357 | 0.13558 | 0.6174 |
-| PV-MoE-Adapter | **0.13613** | **0.03567** | **0.9422** | **0.35577** | **0.98064** | **0.2948** | **0.25546** | **0.13159** | **0.6256** |
+<p align="center"><img src="figures/table2_forecasting_performance.png" width="900" alt="Table 2. Six-station results for water temperature, total phosphorus, and total nitrogen."></p>
 
 **Table 3. Electrical conductivity, permanganate index, and pH**
 
@@ -97,37 +80,17 @@ PV-MoE-Adapter has the lowest nMAE on all six reported indicators. XLinear has t
 | Timestral | 0.37603 | 0.31733 | 0.6674 | 0.37636 | 0.53166 | 0.3516 | 0.45523 | 0.44356 | 0.3257 |
 | PV-MoE-Adapter | **0.37380** | **0.31071** | **0.6715** | **0.36378** | **0.51597** | **0.3898** | **0.43589** | 0.45029 | 0.3334 |
 
-### Computational efficiency
-
-The efficiency experiment compares the adapter with four fully fine-tuned foundation models. Figure 10 shows training time per 808 updates, the historical test macro nMAE, trainable parameter count, and mean inference latency per batch. The adapter uses 2.035 M trainable parameters and its optimized inference path averages 137.4 ms per batch.
-
-<p align="center"><img src="figures/efficiency_tradeoff.png" width="900" alt="Efficiency comparison for PV-MoE-Adapter and four fully fine-tuned foundation models"></p>
-
-**Figure 10.** Training cost, forecasting error, and inference latency. The bubble size represents trainable parameters. FT denotes full fine-tuning.
-
-### Component ablation
-
-Figures 3 and 4 show the R² comparisons for selected indicators at Jiangbian Sluice and National Highway 312 Bridge, as presented in the manuscript. Each panel has its own vertical scale. Compare bar heights within the same panel.
-
-<p align="center"><img src="figures/ablation_s1_jiangbian.png" width="900" alt="R-squared ablation at Jiangbian Sluice for water temperature, electrical conductivity, and permanganate index"></p>
-
-**Figure 3.** Component ablation at Jiangbian Sluice (S1).
-
-<p align="center"><img src="figures/ablation_s4_nh312.png" width="900" alt="R-squared ablation at National Highway 312 Bridge for water temperature, total phosphorus, and total nitrogen"></p>
-
-**Figure 4.** Component ablation at National Highway 312 Bridge (S4).
-
 ### Forecast error by lead time
 
-Figures 5 and 6 compare nMAE across forecast leads for the six paper indicators. Each forecasting step corresponds to four hours. The charts use the historical test windows and include the Timestral-123M zero-shot baseline.
+<p align="center"><img src="figures/forecast_error_by_lead.png" width="900" alt="Forecast nMAE across lead times for six water-quality indicators."></p>
 
-<p align="center"><img src="figures/horizon_s2_zhushegang.png" width="900" alt="Lead-time nMAE across six indicators at Zhushegang Mouth"></p>
+### Forecast trajectories
 
-**Figure 5.** Forecast error by lead time at Zhushegang Mouth (S2).
+<p align="center"><img src="figures/forecast_trajectories.png" width="900" alt="Observed values and 4 to 64 hour forecasts for water temperature, electrical conductivity, permanganate index, and pH."></p>
 
-<p align="center"><img src="figures/horizon_s3_xuhuxin.png" width="900" alt="Lead-time nMAE across six indicators at Xuhuxin"></p>
+### Computational efficiency
 
-**Figure 6.** Forecast error by lead time at Xuhuxin (S3).
+<p align="center"><img src="figures/efficiency_tradeoff.png" width="900" alt="Training time, test nMAE, trainable parameters, and per-batch inference latency for the adapter and four fully fine-tuned foundation models."></p>
 
 ## Installation, training, and evaluation
 
@@ -162,7 +125,7 @@ python -m pv_moe_adapter --config configs/taihu_811.json prepare --input /path/t
 | [`pv_moe_adapter/`](pv_moe_adapter/) | Adapter, peer aggregation, expert views, routing, backbone integration, and evaluation |
 | [`configs/`](configs/) | Three-station and full paper protocols |
 | [`data/`](data/) | Dataset instructions, three-station data manifest, and data terms |
-| [`figures/`](figures/) | Ablation, forecast lead time, and efficiency graphics |
+| [`figures/`](figures/) | Model architecture, forecasting results, and efficiency graphics |
 
 ## License
 
